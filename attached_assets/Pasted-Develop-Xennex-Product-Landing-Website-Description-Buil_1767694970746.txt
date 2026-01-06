@@ -1,0 +1,97 @@
+Develop Xennex Product Landing Website
+
+
+Description
+
+Build the official Xennex product-first landing website using Next.js, strictly aligned with the CTO-approved copy and structure.
+This site must position Xennex as an in-house product company, not an agency.
+
+1. Project Setup
+Create a new Next.js app for the Xennex website
+
+Follow the same folder structure, coding standards, and conventions used in Xenbird apps
+
+2. Architecture & Structure
+Maintain Xenbird-level structure and discipline
+
+Clear separation of:
+
+app / pages
+
+components
+
+sections
+
+layouts
+
+styles
+
+utils / constants
+
+Reusable components only
+
+No page-specific hacks
+
+3. Content Implementation
+Implement only the CTO-approved copy
+
+4. UI & UX
+Product-first, clean UI
+
+Minimal animations. Only if they add clarity
+
+Fully responsive
+
+Fast loading and accessible
+
+5. Performance & Quality
+SEO-ready structure
+
+Optimized assets
+
+Clean component hierarchy
+
+(must this structure .not src structure.and using using Next.js,next.js only)
+
+Production-grade code quality  see the task u  can .below i given structure so can u gemme codes for each filexennex-web/
+├── app/
+│   ├── layout.tsx          # Root layout (SEO, providers)
+│   ├── page.tsx            # Landing page
+│   ├── pricing/
+│   │   └── page.tsx
+│   ├── contact/
+│   │   └── page.tsx
+│   └── globals.css
+│
+├── components/
+│   ├── layout/
+│   │   ├── Header.tsx
+│   │   ├── Footer.tsx
+│   │   └── Container.tsx
+│   ├── ui/
+│   │   ├── Button.tsx
+│   │   ├── Badge.tsx
+│   │   └── SectionTitle.tsx
+│   └── shared/
+│       └── Logo.tsx
+│
+├── sections/
+│   ├── HeroSection.tsx
+│   ├── ProblemSection.tsx
+│   ├── ProductOutcomesSection.tsx
+│   ├── WhatWeBuildSection.tsx
+│   ├── HowWeBuildSection.tsx
+│   ├── WhyXennexSection.tsx
+│   ├── TrustSection.tsx
+│   └── CTASection.tsx
+│
+├── lib/
+│   └── seo.ts
+│
+├── constants/
+│   └── copy.ts             # CTO-approved copy ONLY
+│
+├── public/
+│   └── images/
+│
+└── tailwind.config.js
