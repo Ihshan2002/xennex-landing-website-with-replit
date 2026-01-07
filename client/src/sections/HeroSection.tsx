@@ -31,23 +31,19 @@ export function HeroSection() {
           </p>
           
           <div className="pt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link href="/#approach">
-              <a className={cn(
+            <Link href="/#approach" className={cn(
                 buttonVariants({ size: "lg" }),
                 "h-14 px-8 text-lg rounded-none bg-foreground text-background hover:bg-foreground/90 group"
               )}>
                 {COPY.hero.cta}
                 <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
-              </a>
             </Link>
             
-            <Link href="/#why-xennex">
-               <a className={cn(
+            <Link href="/#why-xennex" className={cn(
                   buttonVariants({ size: "lg", variant: "outline" }),
                   "h-14 px-8 text-lg rounded-none border-foreground/20 hover:bg-foreground/5"
                )}>
                 Read Our Manifesto
-              </a>
             </Link>
           </div>
         </div>

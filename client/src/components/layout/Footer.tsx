@@ -18,18 +18,18 @@ export function Footer() {
             <h4 className="font-medium mb-6">Explore</h4>
             <ul className="space-y-4">
               <li>
-                <Link href="/">
-                  <a className="text-muted-foreground hover:text-foreground transition-colors">Product</a>
+                <Link href="/" className="text-muted-foreground hover:text-foreground transition-colors">
+                  Product
                 </Link>
               </li>
               <li>
-                <Link href="/#approach">
-                  <a className="text-muted-foreground hover:text-foreground transition-colors">Approach</a>
+                <Link href="/#approach" className="text-muted-foreground hover:text-foreground transition-colors">
+                  Approach
                 </Link>
               </li>
               <li>
-                <Link href="/pricing">
-                  <a className="text-muted-foreground hover:text-foreground transition-colors">Pricing</a>
+                <Link href="/pricing" className="text-muted-foreground hover:text-foreground transition-colors">
+                  Pricing
                 </Link>
               </li>
             </ul>
@@ -39,13 +39,13 @@ export function Footer() {
             <h4 className="font-medium mb-6">Company</h4>
             <ul className="space-y-4">
               <li>
-                <Link href="/#why-xennex">
-                  <a className="text-muted-foreground hover:text-foreground transition-colors">Why Xennex</a>
+                <Link href="/#why-xennex" className="text-muted-foreground hover:text-foreground transition-colors">
+                  Why Xennex
                 </Link>
               </li>
               <li>
-                <Link href="/contact">
-                  <a className="text-muted-foreground hover:text-foreground transition-colors">Contact</a>
+                <Link href="/contact" className="text-muted-foreground hover:text-foreground transition-colors">
+                  Contact
                 </Link>
               </li>
             </ul>

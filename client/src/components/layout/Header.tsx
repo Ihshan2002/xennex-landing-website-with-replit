@@ -57,26 +57,24 @@ export function Header() {
     >
       <div className="container mx-auto px-6 flex items-center justify-between">
         {/* Logo */}
-        <Link href="/">
-          <a className="text-2xl font-display font-bold tracking-tighter hover:opacity-80 transition-opacity">
-            {COPY.brand}
-          </a>
+        <Link href="/" className="text-2xl font-display font-bold tracking-tighter hover:opacity-80 transition-opacity">
+          {COPY.brand}
         </Link>
 
         {/* Desktop Nav */}
         <nav className="hidden md:flex items-center gap-8">
           {navItems.map((item) => (
-            <Link key={item.label} href={item.href}>
-              <a
-                className={cn(
-                  "text-sm font-medium tracking-wide transition-colors hover:text-primary",
-                  isActive(item.href)
-                    ? "text-primary"
-                    : "text-muted-foreground"
-                )}
-              >
-                {item.label}
-              </a>
+            <Link 
+              key={item.label} 
+              href={item.href}
+              className={cn(
+                "text-sm font-medium tracking-wide transition-colors hover:text-primary",
+                isActive(item.href)
+                  ? "text-primary"
+                  : "text-muted-foreground"
+              )}
+            >
+              {item.label}
             </Link>
           ))}
         </nav>
@@ -97,14 +95,12 @@ export function Header() {
             )}
           </Button>
           
-          <Link href="/contact">
-            <a className={cn(
+            <Link href="/contact" className={cn(
                 buttonVariants({ variant: "default" }),
                 "rounded-none bg-foreground text-background hover:bg-foreground/90 font-medium px-6"
               )}>
               {COPY.nav.contact}
-            </a>
-          </Link>
+            </Link>
         </div>
 
         {/* Mobile Menu Toggle */}
@@ -124,13 +120,13 @@ export function Header() {
       {isMobileMenuOpen && (
         <div className="md:hidden absolute top-full left-0 right-0 bg-background border-b border-border p-6 flex flex-col gap-4 animate-in slide-in-from-top-5">
           {navItems.map((item) => (
-            <Link key={item.label} href={item.href}>
-              <a
-                className="text-lg font-medium py-2 border-b border-border/10"
-                onClick={() => setIsMobileMenuOpen(false)}
-              >
-                {item.label}
-              </a>
+            <Link 
+              key={item.label} 
+              href={item.href}
+              className="text-lg font-medium py-2 border-b border-border/10"
+              onClick={() => setIsMobileMenuOpen(false)}
+            >
+              {item.label}
             </Link>
           ))}
           <div className="flex items-center justify-between pt-4">
@@ -146,13 +142,12 @@ export function Header() {
                 <><Sun className="h-4 w-4" /> Light Mode</>
               )}
             </Button>
-            <Link href="/contact">
-              <a 
-                className={cn(buttonVariants({ variant: "default" }))}
-                onClick={() => setIsMobileMenuOpen(false)}
-              >
-                {COPY.nav.contact}
-              </a>
+            <Link 
+              href="/contact"
+              className={cn(buttonVariants({ variant: "default" }))}
+              onClick={() => setIsMobileMenuOpen(false)}
+            >
+              {COPY.nav.contact}
             </Link>
           </div>
         </div>
